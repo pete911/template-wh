@@ -86,8 +86,8 @@ gopkg.in/evanphx/json-patch.v4 v4.13.0 h1:czT3CmqEaQ1aanPc5SdlgQrrEIb8w/wwCvWWnf
 gopkg.in/evanphx/json-patch.v4 v4.13.0/go.mod h1:p8EYWUEYMpynmqDbY58zCKCFZw8pRWMG4EsWvDvM72M=
 gopkg.in/inf.v0 v0.9.1 h1:73M5CoZyi3ZLMOyDlQh031Cx6N9NDJ2Vvfl76EDAgDc=
 gopkg.in/inf.v0 v0.9.1/go.mod h1:cWUDdTG/fYaXco+Dcufb5Vnc6Gp2YChqWtbxRZE0mXw=
-k8s.io/api v0.37.4 h1:nsUhFkIZbo2sAv1lssWDFpB340LFBkdHbYrkvDBTD50=
-k8s.io/api v0.37.4/go.mod h1:9pfOu8zQ0AkAGy8FFp3cileSGRUrrcuwgq3Rrt6kZUU=
+k8s.io/api v0.38.0 h1:fExTVbaCwiszifvdBkSVSkuiri3Hz8bxy4oQMmJ1hRo=
+k8s.io/api v0.38.0/go.mod h1:FzBNoo1IE++8HRlmrFmpjJfnMx8BbAQnOu4VfBGkrjI=
 k8s.io/apimachinery v0.38.0 h1:X3Uwhd8mbdR71km4PoGATRMs++/DvLC/xtwaQnyiByM=
 k8s.io/apimachinery v0.38.0/go.mod h1:wPvcYl5O5p68xGrJyLLTUHXZR3030eSB1tvwwyeZujA=
 k8s.io/client-go v0.37.4 h1:7fEnnYp25zR/fRg352GxRaXC5j6UDtSGTVyfJCwax6Q=
